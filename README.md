@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂一翻云**
 >
-> [访问官网](https://eoht.net/serve/airport/1fly) · <a href="#1fly-vpn-plans">查看套餐与优惠</a> · <a href="#1fly-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#1fly-vpn-plans">查看套餐与优惠</a> · <a href="#1fly-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付版 ¥98/年、60GB/月，适合轻度使用或备用线路；需要更多流量时可比较下方其他档位。
 > - **服务方式**：专线节点，自研客户端与通用订阅并存，可按使用习惯选择；通用订阅可导入兼容的第三方软件。
