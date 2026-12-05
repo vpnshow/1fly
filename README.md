@@ -1,6 +1,6 @@
 <a id="1fly-vpn-review"></a>
 
-# 一翻云(1fly)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 一翻云机场（1fly）VPN评测：官网入口、专线套餐与客户端订阅
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/1fly) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,12 @@
 >
 > <a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#1fly-vpn-plans">查看套餐与优惠</a> · <a href="#1fly-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：年付版 ¥98/年、60GB/月，适合轻度使用或备用线路；需要更多流量时可比较下方其他档位。
+> - **入门方案**：轻享版 ¥20/月、150GB/月；年付版 ¥98/年、60GB/月，一次付清全年费用。
 > - **服务方式**：专线节点，自研客户端与通用订阅并存，可按使用习惯选择；通用订阅可导入兼容的第三方软件。
-> - **优惠与场景**：新用户可用 9 折码；原生 IP 节点支持主流流媒体与 AI，选择前可查看对应套餐及测速、解锁记录。
+> - **新人优惠**：新用户可用 `1FLYYUN` 享 9 折，适用年付套餐按表中年付价再打 9 折。
 >
 
-一翻云（1fly）是同时提供自研客户端和通用订阅的机场服务，常见叫法包括“一翻云 VPN”“一翻云梯子”和“一翻云机场”。通用订阅可在兼容软件中使用代理节点；轻度用户可先看 ¥98 年付小包，需要更多流量时再比较月付档位、专线质量与解锁范围。
+一翻云（1fly）提供专线节点。轻享版可以按月购买，年付版适合每月用量在 60GB 以内的用户。登录自研客户端即可使用，习惯第三方软件的用户也可以导入通用订阅。
 
 <a id="1fly-official-website"></a>
 
@@ -30,9 +30,9 @@
 
 ## 一翻云(1fly)VPN怎么样？线路特点、流媒体与适用人群
 
-**一翻云(1fly)** 提供专线节点、自研客户端和通用订阅，公开套餐从 60GB 年付版到 1.2TB 极致版。页面将全局负载均衡、动态加速与晚高峰不限速列为线路保障，本页另有高峰期测速供购买前对照。
+**一翻云(1fly)** 提供专线节点、自研客户端和通用订阅，公开套餐从 60GB 年付版到 1.2TB 极致版。页面将全局负载均衡、动态加速与晚高峰不限速列为线路保障，下方历史截图记录的是下午测速。
 
-- 自研客户端适合快速登录，通用订阅兼容 **Clash、Sing-box、v2rayN、Shadowrocket**；
+- 自研客户端可直接登录。通用订阅兼容 **Clash、Sing-box、v2rayN、Shadowrocket**，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 可用于 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
 - 节点覆盖香港、台湾、日本、新加坡、美国、英国及其他页面所列地区。
@@ -44,7 +44,7 @@
 > [!TIP]
 >
 > - **新用户 9 折优惠码**：`1FLYYUN`
-> - 季付**95**折/年付**85**折/2年付**8**折/3年付**7**折，配合优惠码后的实时价格以结算页为准
+> - **周期优惠**：套餐介绍列有季付 9.5 折、年付 8.5 折、两年付 8 折、三年付 7 折。表中年付金额为用码前标价，符合条件的新用户可在该价格上再享 9 折。
 > - **新手建议**：轻度使用选**年付版**，日常流媒体与 AI 工具推荐**舒享版 / 尊享版**。
 >
 
@@ -93,7 +93,7 @@
 
 ### 一翻云(1fly)VPN最低多少钱？
 
-当前页面列出的最低门槛是 60GB/月年付版 ¥98；年付需要一次支付全年费用。希望降低首次尝试成本时，可先核对结算页是否有更适合的月付方案。
+按月购买从轻享版 ¥20/月起，每月提供 150GB；年付版标价 ¥98/年，每月提供 60GB，一次付清全年费用。
 
 <a id="1fly-client-vs-subscription"></a>
 
@@ -101,7 +101,7 @@
 
 希望快速登录可先看自研客户端；已经熟悉 Clash、Sing-box、v2rayN 或 Shadowrocket，则可使用通用订阅。
 
-还可继续比较同样提供客户端方案的[闪跃](https://eoht.net/serve/airport/flashleap)和[Sogo云](https://eoht.net/serve/airport/sogo)，或查看[线路选择指南](https://eoht.net/serve/routes/selection)、[流媒体观影指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)及[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+还可继续比较同样提供客户端方案的[闪跃](https://eoht.net/serve/airport/flashleap)和[Sogo云](https://eoht.net/serve/airport/sogo)，或查看[线路选择指南](https://eoht.net/serve/routes/selection)、[流媒体观影指南](https://eoht.net/streaming/summary)及[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即购买一翻云套餐](https://eoht.net/serve/airport/1fly)
 
