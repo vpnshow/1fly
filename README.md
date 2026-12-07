@@ -24,13 +24,11 @@
 
 [立即购买一翻云套餐](https://eoht.net/serve/airport/1fly)
 
-**本页汇总一翻云(1fly)机场推广注册入口、套餐价格、优惠码与测速记录；购买前请以结算页信息为准。**
-
 <a id="1fly-airport-overview"></a>
 
 ## 一翻云(1fly)VPN怎么样？线路特点、流媒体与适用人群
 
-**一翻云(1fly)** 提供专线节点、自研客户端和通用订阅，公开套餐从 60GB 年付版到 1.2TB 极致版。页面将全局负载均衡、动态加速与晚高峰不限速列为线路保障，下方历史截图记录的是下午测速。
+**一翻云(1fly)** 提供专线节点、自研客户端和通用订阅，公开套餐从 60GB 年付版到 1.2TB 极致版。页面将全局负载均衡、动态加速与晚高峰不限速列为线路保障。
 
 - 自研客户端可直接登录。通用订阅兼容 **Clash、Sing-box、v2rayN、Shadowrocket**，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
@@ -61,23 +59,6 @@
 <a id="1fly-speed-test"></a>
 
 ## 一翻云(1fly)VPN线路、流媒体解锁与测速记录
-
-### 历史截图的文字结果
-
-来源为本页已有的 FFQ.LA / MiaoKo 测速截图。图中时间为 **2026-05-04 16:14:14（CST）**，环境标注华东上海 Azure、10Gbps，工具为喵速 4.3.8-Meta，10 线程；这是云端测试环境，不是家庭宽带的新实测。
-
-下表摘录部分节点，保留原图的速度单位，未换算为 Mbps；完整记录见下方原图。
-
-| 节点（截图摘录） | TLS RTT | HTTPS 延迟 | 平均速度（原图单位） | 最高速度（原图单位） | 其他记录 |
-| --- | --- | --- | --- | --- | --- |
-| 新加坡07 | 83ms | 434ms | 44.28MB | 73.66MB | UDP：FullCone |
-| 日本03 | 84ms | 431ms | 59.58MB | 78.24MB | UDP：FullCone |
-| 美国04 | 201ms | 852ms | 55.35MB | 96.13MB | UDP：FullCone |
-| 香港19 | 42ms | 192ms | 39.75MB | 45.72MB | UDP：FullCone |
-| 台湾02 | 53ms | 280ms | 3.99MB | 7.57MB | UDP：FullCone |
-| 新加坡04 | 82ms | 411ms | 41.65MB | 76.53MB | UDP：Unknown |
-
-速度与延迟属于该次测试；Unknown 是该项检测未确定，不能据此认定 UDP 一定不可用。截图不是晚高峰记录，也不能证明当前专线类型或解锁状态。
 
 ![一翻云(1fly) 三网拓扑](https://i.eoht.net/airport/1fly_analyze.webp)
 
