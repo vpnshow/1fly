@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer">访问官网</a> · <a href="#1fly-vpn-plans">查看套餐与优惠</a> · <a href="#1fly-speed-test">查看测速与解锁</a> · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：轻享版 ¥20/月、150GB/月；年付版 ¥98/年、60GB/月，一次付清全年费用。
+> - **新人 9 折码**：`1FLYYUN`，适用年付套餐可在年付价上再打 9 折。
 > - **服务方式**：专线节点，自研客户端与通用订阅并存，可按使用习惯选择；通用订阅可导入兼容的第三方软件。
-> - **新人优惠**：新用户可用 `1FLYYUN` 享 9 折，适用年付套餐按表中年付价再打 9 折。
 >
 
 一翻云（1fly）提供专线节点。轻享版可以按月购买，年付版适合每月用量在 60GB 以内的用户。登录自研客户端即可使用，习惯第三方软件的用户也可以导入通用订阅。
